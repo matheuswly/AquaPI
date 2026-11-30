@@ -13,15 +13,15 @@ export async function responder(mensagem, produtos) {
   const texto = mensagem.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
   const demo = () => {
     if (/pedido|compr|solicit|plano|preco|assinatura/.test(texto)) {
-      return 'Na seção Planos, escolha um pacote e clique em Solicitar. O formulário gera um protocolo para consultar o pedido. A contratação é simulada.';
+      return 'Na seção Planos, escolha um pacote e clique em Solicitar. O formulário gera um protocolo para consultar o pedido.';
     }
     if (/medic|leitura|oxigen|painel|alert|viveir|ciclo|temperatura|salinidade|amonia/.test(texto)) {
-      return 'Abra o Painel e selecione um viveiro. Você pode visualizar a previsão simulada, consultar alertas ou usar Nova leitura para registrar uma medição fictícia.';
+      return 'Abra o Painel e selecione um viveiro. Você pode visualizar a previsão calculada, consultar alertas ou usar Nova leitura para registrar uma medição fictícia.';
     }
     if (/aquapi|camar[aã]o|produto|ajuda|ola|funciona/.test(texto)) {
       return 'Sou a Lia, atendente do AquaPI. Posso orientar você a conhecer os planos, navegar pelo painel ou registrar uma leitura.';
     }
-    return 'Posso ajudar com planos, pedidos simulados, navegação e qualidade da água no AquaPI. Qual desses temas você quer explorar?';
+    return 'Posso ajudar com planos, a partir de dados calculados do sensor, navegação e qualidade da água no AquaPI. Qual desses temas você quer explorar?';
   };
 
   const chave = process.env.GEMINI_API_KEY?.trim();
