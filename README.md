@@ -1,6 +1,6 @@
 # AquaPI
 
-Protótipo acadêmico de monitoramento da qualidade da água em viveiros de camarão. A demonstração tem como cenário Cajueiro da Praia (PI) e atende a tratadores, produtores e técnicos de campo.
+Protótipo acadêmico de monitoramento da qualidade da água em viveiros de camarão, utilizando uma combinação de Hardware e Software. A demonstração tem como cenário Cajueiro da Praia (PI) e atende a tratadores, produtores e técnicos de campo.
 
 **AV3 Interdisciplinar** · Desenvolvimento Web para IA e Banco de Dados · Instituto de Tecnologia (PIT)  
 **Professor de Desenvolvimento Web para IA:** Tiago Martins Ribeiro
