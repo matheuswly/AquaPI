@@ -97,13 +97,13 @@
     <section class="wrap section" id="planos" aria-labelledby="planos-titulo">
       <p class="eyebrow">Catálogo demonstrativo</p>
       <h2 id="planos-titulo">Planos AquaPI</h2>
-      <p class="intro">Escolha um pacote para testar o fluxo de contratação. Os valores são fictícios e a solicitação é gratuita.</p>
+      <p class="intro">Escolha um pacote para testar o fluxo de contratação. A solicitação é gratuita.</p>
       <div class="cards" id="catalogo" aria-live="polite"><p>Carregando planos…</p></div>
     </section>
 
     <section class="order-section" id="pedidos" aria-labelledby="pedidos-titulo">
       <div class="wrap section order-layout">
-        <div><p class="eyebrow">Pedidos</p><h2 id="pedidos-titulo">Consulte sua solicitação</h2><p class="intro">Use o protocolo recebido no cadastro e o mesmo e-mail fictício para consultar ou cancelar o pedido.</p></div>
+        <div><p class="eyebrow">Pedidos</p><h2 id="pedidos-titulo">Consulte sua solicitação</h2><p class="intro">Use o protocolo recebido no cadastro e o e-mail para consultar ou cancelar o pedido.</p></div>
         <form id="consulta" class="card stacked">
           <label>Protocolo <input name="id" type="number" min="1" max="9007199254740991" required></label>
           <label>E-mail <input name="email" type="email" maxlength="160" autocomplete="off" placeholder="exemplo@example.com" required></label>
@@ -130,8 +130,8 @@
     <div class="dialog-head"><h2 id="pedido-titulo">Solicitar plano</h2><button class="close" type="button" data-close aria-label="Fechar">×</button></div>
     <p id="plano-escolhido" class="subtle"></p>
     <form id="pedido" class="stacked">
-      <label>Nome fictício <input name="nome" minlength="2" maxlength="80" required></label>
-      <label>E-mail fictício <input name="email" type="email" maxlength="160" placeholder="exemplo@example.com" required></label>
+      <label>Nome  <input name="nome" minlength="2" maxlength="80" required></label>
+      <label>E-mail <input name="email" type="email" maxlength="160" placeholder="exemplo@example.com" required></label>
       <button class="button primary" type="submit">Gerar pedido simulado</button>
       <p class="feedback" role="status"></p>
       <button class="button secondary" id="ver-pedido" type="button" hidden>Ir para consulta</button>
